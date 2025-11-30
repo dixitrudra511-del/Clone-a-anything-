@@ -1,0 +1,5 @@
+{
+  "name": "CloneAI - Website & App Generator",
+  "description": "A powerful AI-driven tool that clones and generates websites and functional web apps from simple prompts or URLs using the Google Gemini API. Features instant code generation, live preview, and intelligent error correction.",
+  "requestFramePermissions": []
+}

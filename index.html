@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="https://fav.farm/⚡" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="Clone any website or generate functional web apps instantly with AI." />
+    <title>CloneAI | Universal Web App & Website Generator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                50: '#fffbeb',
+                100: '#fef3c7',
+                200: '#fde68a',
+                300: '#fcd34d',
+                400: '#fbbf24', // Amber 400
+                500: '#f59e0b', // Amber 500
+                600: '#d97706', // Amber 600
+                900: '#78350f',
+              },
+              accent: {
+                300: '#fde047', // Yellow 300
+                400: '#facc15', // Yellow 400
+                500: '#eab308', // Yellow 500
+                600: '#ca8a04', // Yellow 600
+                glow: 'rgba(234, 179, 8, 0.5)'
+              },
+              dark: {
+                bg: '#020617',    // Slate 950
+                card: '#0f172a',  // Slate 900
+                border: '#1e293b' // Slate 800
+              }
+            },
+            animation: {
+              'glow': 'glow 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'pulse-fast': 'pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            },
+            keyframes: {
+              glow: {
+                '0%, 100%': { opacity: 1, boxShadow: '0 0 20px rgba(234, 179, 8, 0.6)' },
+                '50%': { opacity: .6, boxShadow: '0 0 10px rgba(234, 179, 8, 0.3)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #020617;
+        color: #f8fafc;
+      }
+      /* Custom scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0f172a; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #334155; 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #475569; 
+      }
+      .glass-panel {
+        background: rgba(15, 23, 42, 0.7);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
